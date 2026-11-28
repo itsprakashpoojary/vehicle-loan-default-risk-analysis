@@ -58,7 +58,7 @@ Lenders lose money when a borrower misses the very first EMI. This project answe
 | ![Default rate by credit score](images/06_default_rate_by_credit_score.png) | ![Default rate by enquiries](images/08_default_rate_by_enquiries.png) |
 | ![ROC and PR curves](images/11_roc_and_pr_curves.png) | ![Baseline vs balanced](images/12_baseline_vs_balanced_model.png) |
 
-> 💡 **Add your Tableau dashboard screenshot** at `images/dashboard_preview.png` and uncomment the line below in this README.
+> 💡 **Dashboard screenshot:**
 >
 > ![Tableau Dashboard](images/dashboard_preview.png)
 
