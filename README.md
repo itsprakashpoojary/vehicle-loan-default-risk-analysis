@@ -60,7 +60,7 @@ Lenders lose money when a borrower misses the very first EMI. This project answe
 
 > 💡 **Add your Tableau dashboard screenshot** at `images/dashboard_preview.png` and uncomment the line below in this README.
 >
-> <!-- ![Tableau dashboard](images/dashboard_preview.png) -->
+> ![Tableau Dashboard](images/dashboard_preview.png)
 
 ---
 
